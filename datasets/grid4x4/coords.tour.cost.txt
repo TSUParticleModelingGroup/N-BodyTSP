@@ -1,0 +1,3 @@
+Final Cost: 17.6569
+Optimal cost: 16.0000
+Percent error: 10.3553%
